@@ -14,3 +14,6 @@ However at this moment SolisCloud is very much still work in progress, so if you
 
 The readme provides info on how to install, configure and run the integration. This wiki contains background info and an FAQ.
 
+Table of Contents:
+[FAQ](https://github.com/hultenvp/solis-sensor/wiki/FAQ)
+
