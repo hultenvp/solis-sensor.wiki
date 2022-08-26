@@ -13,6 +13,16 @@ Yes, if they're all registered under the same plantId/stationId then the integra
 If you have more than one plant or more than one account then for now you'll need to add an extra config in the configuration.yaml for each additional plant and/or account.
 You can also run platform v2 and SolisCloud in parallel. Inverters can be registered at both services at the same time and the integration can use both of them as well. Just add 2 configs to your configuration.yaml; one for the platform v2 account and one for the SolisCloud account
 
+## You ask me for debug logs, how do I do that.
+I do assume you know where to find the HA logs. Typically you'll only see errors and warnings in the logs. To switch on debug level logging for the Solis integration add the following lines to your configuation.yaml:
+```
+logger:
+  default: warning
+  logs:
+    custom_components.solis: debug
+```
+Restart HA and collect the debug info from the log.
+
 # Platform v2
 ## My energy dashboard data is wrong; it is polluted by data from yesterday
 See general section
