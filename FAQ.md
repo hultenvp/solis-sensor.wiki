@@ -9,7 +9,7 @@ There are 2 main causes for this problem
 2. SolisCloud timezone configuration. Make sure that you have correctly configured the timezone in the settings and that you enabled Daylight Saving Time (DST)
 
 ## I have more than one inverter, can I add them all?
-Yes, if they're all registered under the same plantId then the integration will do it automatically for you.
+Yes, if they're all registered under the same plantId/stationId then the integration will do it automatically for you.
 If you have more than one plant or more than one account then for now you'll need to add an extra config in the configuration.yaml for each additional plant and/or account.
 You can also run platform v2 and SolisCloud in parallel. Inverters can be registered at both services at the same time and the integration can use both of them as well. Just add 2 configs to your configuration.yaml; one for the platform v2 account and one for the SolisCloud account
 
