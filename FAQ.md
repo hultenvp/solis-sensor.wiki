@@ -36,11 +36,12 @@ The platform v2 server is hardly ever down for maintenance, but if it is down th
 # SolisCloud
 ## Should I use platform v2 (m.ginlong.com) or SolisCloud?
 SolisCloud is still under development and things can break at any time. For example there are workarounds in the code to correct wrong values, these might come and go at any time. Also SolisCloud is way more often down for maintenance and can be down for hours.
-Also the integration is working, but still grows along with SolisCloud. So if you use the SolisCloud option and run into a bug I do expect you to help me out isolating the bug by providing complete bug reports with logging, screenshots and full description as well as running test versions for validation.
-If that's not your thing then perhaps platform v2 is a better primary solution for now. Not that you can run both in parallel. Just add 2 configs to your configuration.yaml.
+The integration is working, but still in beta and grows along with SolisCloud. So if you use the SolisCloud option and file a bug I do expect you to help me out isolating the bug by providing complete bug reports with logging, screenshots and full description as well as running test versions for validation.
+If that's not your thing then perhaps platform v2 is a better primary solution for now. Note that you can run both in parallel: Just add 2 configs to your configuration.yaml.
 
 ## How do I obtain key & secret for SolisCloud?
 Navigate to https://soliscloud.com/#/apimanage and follow the menu flow to obtain key and secret. Copy them to your HA config and you're good to go.
+Sometime people can find the link under "basic settings" others don't. If you do not see it, just use the link.
 
 ## Where do I find the stationID?
 If you navigate to station details on the SolisCloud webpage you'll see the following URL: https://soliscloud.com/#/station/stationdetail_1?id=<long number>.
