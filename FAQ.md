@@ -3,7 +3,7 @@ This section contains common questions and issues.
 The items are sorted on General, platform v2 and SolisCloud
 
 # General
-## My energy dashboard data is wrong; it is polluted by data from yesterday
+## My energy dashboard data is wrong; it is polluted with energy data from yesterday
 There are 2 main causes for this problem
 1. non-hybrid inverters switch off in the night and switch on again in the morning. Platform v2 only resets in the morning when it receives new data. Until then the server returns the old value. The integration tries to filter out these old values. This works fine if it wasn't complicated by hybrid systems with a battery that happen to switch off at unexpected times in the night and the fact that the solution must survive a HA restart. The solution is relatively robust now, but with all varieties of inverters in the field there might still be cases where you see the integration resetting at the wrong time. In those cases file a bug with a complete debug log and a screenshot of "energy today" and "state".
 2. SolisCloud timezone configuration. Make sure that you have correctly configured the timezone in the settings and that you enabled Daylight Saving Time (DST)
@@ -24,7 +24,7 @@ logger:
 Restart HA and collect the debug info from the log.
 
 # Platform v2
-## My energy dashboard data is wrong; it is polluted by data from yesterday
+## My energy dashboard data is wrong; it is polluted with energy data from yesterday
 See general section
 
 ## My sensors are not updating
@@ -46,4 +46,7 @@ Sometime people can find the link under "basic settings" others don't. If you do
 ## Where do I find the stationID?
 If you navigate to station details on the SolisCloud webpage you'll see the following URL: https://soliscloud.com/#/station/stationdetail_1?id=<long number>.
 The number is your stationID. Copy it to your config.
+
+## My energy dashboard data is wrong; it is polluted with energy data from yesterday
+See general section
 
