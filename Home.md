@@ -16,4 +16,5 @@ The readme provides info on how to install, configure and run the integration. T
 
 # Table of Contents:
 [FAQ](https://github.com/hultenvp/solis-sensor/wiki/FAQ)
+[SolisCloud issues](https://github.com/hultenvp/solis-sensor/wiki/Soliscloud-issues)
 
