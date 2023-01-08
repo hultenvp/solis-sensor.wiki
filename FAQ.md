@@ -23,7 +23,7 @@ logger:
 ```
 Restart HA and collect the debug info from the log.
 
-# Platform v2
+# Platform v2 (ginlong.com/solarman.com/etc)
 ## My energy dashboard data is wrong; it is polluted with energy data from yesterday
 See general section
 
